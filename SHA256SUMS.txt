@@ -1,0 +1,6 @@
+8230d78714626cdccf9c48f85332a64df3f83f4b5f0b1d740eda52fe5208a880  papers/Wang-01-Tails.pdf
+5a1e4c44f5f4e0cc7018218a89b04103cf4209db2c869f267c622cefa41c19c2  papers/Wang-02-Cartan.pdf
+039ef43c3c741de1d17e732641a67b5df3a2f98cc265c846bd52b30f7f41483a  papers/Wang-03-Density.pdf
+8221a32ad234d45632d1a3be76e120df199993f27f5facd95522c9c36bf07e90  papers/Wang-04-Arithmetic.pdf
+6465de81b2f4ea3df9b982cf20f67177ad02bc42d4da60169615ee693d8f19c5  papers/Wang-05-Transport.pdf
+e4eccc614bac187cd069a3e1690873b4c800072eaebb29bd2695a98b271c0b25  papers/Wang-06-Pressure.pdf

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the individual manuscript using its entry in papers.bib. This record describes the collection."
+title: "Six research drafts on the critical Harper operator"
+authors:
+  - family-names: Wang
+    given-names: Yunkang
+    affiliation: "School of Geological Engineering and Geomatics, Chang'an University"
+version: "1.0.0"
+url: "https://github.com/xingalwang/critical-harper-preprints"
+abstract: "Proposed arguments on the spectrum, operator algebra, density of states and dynamics of the critical almost Mathieu operator. AI-generated mathematical arguments await independent verification."
+keywords:
+  - critical almost Mathieu operator
+  - Harper operator
+  - spectral theory
+  - Hausdorff dimension
+  - quantum transport
