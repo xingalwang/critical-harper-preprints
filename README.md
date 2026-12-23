@@ -7,7 +7,13 @@ School of Geological Engineering and Geomatics, Chang'an University, Xi'an, Chin
 
 The critical almost Mathieu operator has a spectrum whose geometry depends on the arithmetic of the frequency. These six manuscripts explore that geometry, the distribution of spectral mass and the evolution of wave packets.
 
-**Status and authorship.** Yunkang Wang directed the research and chose among approaches at key stages. Generative AI developed the proposed mathematical arguments and drafted the manuscripts. OpenAI Codex prepared this revision. The proofs await independent verification. Some papers share methods, so agreement between them cannot establish correctness.
+## Author's statement
+
+**These six manuscripts report my independent research on the critical Harper operator, conducted with the assistance of generative AI.** I set the research direction and chose among approaches at key stages. Under my direction, generative AI developed the proposed mathematical arguments and drafted the manuscripts. OpenAI Codex prepared this revision. The main proofs await independent verification.
+
+By early morning on 20 December 2026 (Beijing time), I had a complete private draft of Paper 01, including a proposed proof of tail invariance. A first draft of Paper 06, presenting the pressure formula, followed later that morning. I had both drafts in hand before I learned of the related preprints by X. Zhan and by W. Y. Liu and coauthors.
+
+I initially planned to work through each argument and check it carefully before circulating the manuscripts. After learning of those preprints, I [released all six drafts together](https://github.com/xingalwang/critical-harper-preprints/releases/tag/v1.0.0) on 23 December, earlier than planned. I will continue to check the arguments and refine the exposition.
 
 ## Where to start
 
@@ -47,4 +53,4 @@ The candidate formula identifies typical spectral dimensions with the zero of a 
 
 ## Version and citation
 
-The manuscripts are dated 23 December 2026. The earlier date on their title pages refers to private working drafts. It does not establish a public disclosure date. For a specific result, cite the individual manuscript and version using [papers.bib](papers.bib). The [collection record](CITATION.cff) covers all six drafts.
+The title pages give 20 December 2026 as the date of the private drafts. The manuscripts were revised and first made public on 23 December 2026. Some papers share methods, so agreement between them cannot establish correctness. For a specific result, cite the individual manuscript and version using [papers.bib](papers.bib). The [collection record](CITATION.cff) covers all six drafts.
